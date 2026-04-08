@@ -1,0 +1,12 @@
+streamlit==1.45.1
+pandas==2.2.3
+numpy==2.2.5
+scikit-learn==1.6.1
+sqlalchemy==2.0.40
+bcrypt==4.3.0
+python-dotenv==1.1.0
+plotly==6.1.1
+matplotlib==3.10.1
+requests==2.32.3
+Pillow==11.2.1
+streamlit-authenticator==0.4.2
